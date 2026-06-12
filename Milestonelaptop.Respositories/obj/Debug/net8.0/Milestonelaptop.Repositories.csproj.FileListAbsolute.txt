@@ -1,0 +1,17 @@
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\bin\Debug\net8.0\Milestonelaptop.Repositories.deps.json
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\bin\Debug\net8.0\Milestonelaptop.Repositories.runtimeconfig.json
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\bin\Debug\net8.0\Milestonelaptop.Repositories.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\bin\Debug\net8.0\Milestonelaptop.Repositories.pdb
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\bin\Debug\net8.0\Milestonelaptop.Models.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\bin\Debug\net8.0\Milestonelaptop.Models.pdb
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\Milestonelaptop.Repositories.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\Milestonelaptop.Repositories.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\Milestonelaptop.Repositories.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\Milestonelaptop.Repositories.AssemblyInfo.cs
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\Milestonelaptop.Repositories.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\Mileston.3D09D73D.Up2Date
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\Milestonelaptop.Repositories.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\refint\Milestonelaptop.Repositories.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\Milestonelaptop.Repositories.pdb
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\Milestonelaptop.Repositories.genruntimeconfig.cache
+C:\Users\Lenovo\Downloads\Enterprise computing 2\Milestonelaptop.Respositories\obj\Debug\net8.0\ref\Milestonelaptop.Repositories.dll

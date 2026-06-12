@@ -1,0 +1,40 @@
+﻿@model BNSWork.ViewModels.AccountViewModel
+
+@{
+    ViewData["Title"] = "My Account";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<div>
+    <h2>Account Information</h2>
+    <table class="table">
+        <tr>
+            <th>Account Number</th>
+            <td>@Model.AccountNumber</td>
+        </tr>
+        <tr>
+            <th>Account Type</th>
+            <td>@Model.AccountType</td>
+        </tr>
+        <tr>
+            <th>Balance</th>
+            <td>@Model.Balance</td>
+        </tr>
+        <tr>
+            <th>Currency</th>
+            <td>@Model.Currency?.ShortName</td>
+        </tr>
+        <tr>
+            <th>Card Number</th>
+            <td>@Model.CardNumber</td>
+        </tr>
+        <tr>
+            <th>Card Expiry Date</th>
+            <td>@Model.CardExpirationDate</td>
+        </tr>
+    </table>
+</div>
+
+
+<a href="@Url.Action("Index", "Home")" class="btn btn-primary">Back to Home</a>

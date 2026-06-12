@@ -1,0 +1,397 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\BNSWork.Web.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BNSWork.Web.o6oq2s5c4q.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\14795933-af88-4392-9d33-34656ca51769_bankbanner.jpeg",
+      "PackagePath": "staticwebassets\\img\\14795933-af88-4392-9d33-34656ca51769_bankbanner.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\1ee32479-f2c5-4349-b9b1-039c72ff1baf_User3.jpeg",
+      "PackagePath": "staticwebassets\\img\\1ee32479-f2c5-4349-b9b1-039c72ff1baf_User3.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\35c32767-d272-4c15-8247-e99a61a23462_apple.png",
+      "PackagePath": "staticwebassets\\img\\35c32767-d272-4c15-8247-e99a61a23462_apple.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\46fc45aa-1d34-48e1-828b-d32c65facfe5_apple.png",
+      "PackagePath": "staticwebassets\\img\\46fc45aa-1d34-48e1-828b-d32c65facfe5_apple.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\4d02f157-2d55-419c-b3cf-f5bb8bae2e00_user6.jpeg",
+      "PackagePath": "staticwebassets\\img\\4d02f157-2d55-419c-b3cf-f5bb8bae2e00_user6.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\5569d553-ce33-4bcd-88bd-5cad0014ed4d_apple.png",
+      "PackagePath": "staticwebassets\\img\\5569d553-ce33-4bcd-88bd-5cad0014ed4d_apple.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\5ca04477-a1ea-4c6c-9fb3-d8ff33db910e_default.png",
+      "PackagePath": "staticwebassets\\img\\5ca04477-a1ea-4c6c-9fb3-d8ff33db910e_default.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\6cecdae3-64d0-4210-bf5c-31dd648523f6_morris.jpeg",
+      "PackagePath": "staticwebassets\\img\\6cecdae3-64d0-4210-bf5c-31dd648523f6_morris.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\767271ea-8a44-40e6-9e8a-ece9fbe358b9_user6.jpeg",
+      "PackagePath": "staticwebassets\\img\\767271ea-8a44-40e6-9e8a-ece9fbe358b9_user6.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\7cd09097-7439-4061-a2a0-c1f9e7752d21_apple.png",
+      "PackagePath": "staticwebassets\\img\\7cd09097-7439-4061-a2a0-c1f9e7752d21_apple.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\7d254a7c-cba0-4700-95cc-ff5d49291e11_apple.png",
+      "PackagePath": "staticwebassets\\img\\7d254a7c-cba0-4700-95cc-ff5d49291e11_apple.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\8585f8a0-2628-4a1c-851c-4bb5737102c8_user5.jpeg",
+      "PackagePath": "staticwebassets\\img\\8585f8a0-2628-4a1c-851c-4bb5737102c8_user5.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\8c0069fd-c03a-4c1a-9e79-9a929e284c40_apple.png",
+      "PackagePath": "staticwebassets\\img\\8c0069fd-c03a-4c1a-9e79-9a929e284c40_apple.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\92f2b9e0-e816-4e95-9cac-b398c16420c5_bnsbanner.jpeg",
+      "PackagePath": "staticwebassets\\img\\92f2b9e0-e816-4e95-9cac-b398c16420c5_bnsbanner.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\User.jpeg",
+      "PackagePath": "staticwebassets\\img\\User.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\b0f64509-a435-49f6-83e5-4df2e869e15b_user6.jpeg",
+      "PackagePath": "staticwebassets\\img\\b0f64509-a435-49f6-83e5-4df2e869e15b_user6.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\b8c3d92b-8fcd-4b75-b533-cf73b2cbc479_default.png",
+      "PackagePath": "staticwebassets\\img\\b8c3d92b-8fcd-4b75-b533-cf73b2cbc479_default.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\ba745574-4b7e-4b01-9543-5696dc51e8cf_user6.jpeg",
+      "PackagePath": "staticwebassets\\img\\ba745574-4b7e-4b01-9543-5696dc51e8cf_user6.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\bankbanner2.jpeg",
+      "PackagePath": "staticwebassets\\img\\bankbanner2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\bankbanner3.png",
+      "PackagePath": "staticwebassets\\img\\bankbanner3.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\bnsbanner.jpeg",
+      "PackagePath": "staticwebassets\\img\\bnsbanner.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\c04a4e37-bfc6-4d72-b918-84f857dc331f_apple.png",
+      "PackagePath": "staticwebassets\\img\\c04a4e37-bfc6-4d72-b918-84f857dc331f_apple.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\d7157726-77d8-411f-ab30-dcd9fbd1bec0_user4.jpeg",
+      "PackagePath": "staticwebassets\\img\\d7157726-77d8-411f-ab30-dcd9fbd1bec0_user4.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\defaultUser.png",
+      "PackagePath": "staticwebassets\\img\\defaultUser.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\e201a1f8-b8c6-4fe3-97db-123f5e7be578_user7.jpeg",
+      "PackagePath": "staticwebassets\\img\\e201a1f8-b8c6-4fe3-97db-123f5e7be578_user7.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\scotia.png",
+      "PackagePath": "staticwebassets\\img\\scotia.png"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\user4.jpeg",
+      "PackagePath": "staticwebassets\\img\\user4.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\user5.jpeg",
+      "PackagePath": "staticwebassets\\img\\user5.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\user6.jpeg",
+      "PackagePath": "staticwebassets\\img\\user6.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\img\\user7.jpeg",
+      "PackagePath": "staticwebassets\\img\\user7.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.minold.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.minold.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.minold.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.minold.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Lenovo\\Downloads\\Enterprise computing 2\\BNSWork.Web\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BNSWork.Web.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BNSWork.Web.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BNSWork.Web.props",
+      "PackagePath": "build\\BNSWork.Web.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BNSWork.Web.props",
+      "PackagePath": "buildMultiTargeting\\BNSWork.Web.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BNSWork.Web.props",
+      "PackagePath": "buildTransitive\\BNSWork.Web.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

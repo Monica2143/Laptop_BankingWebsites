@@ -1,0 +1,15 @@
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\bin\Debug\net8.0\BNSWork.ViewModels.deps.json
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\bin\Debug\net8.0\BNSWork.ViewModels.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\bin\Debug\net8.0\BNSWork.ViewModels.pdb
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\bin\Debug\net8.0\BNSWork.Models.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\bin\Debug\net8.0\BNSWork.Models.pdb
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\obj\Debug\net8.0\BNSWork.ViewModels.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\obj\Debug\net8.0\BNSWork.ViewModels.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\obj\Debug\net8.0\BNSWork.ViewModels.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\obj\Debug\net8.0\BNSWork.ViewModels.AssemblyInfo.cs
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\obj\Debug\net8.0\BNSWork.ViewModels.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\obj\Debug\net8.0\BNSWork..9E12C1A3.Up2Date
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\obj\Debug\net8.0\BNSWork.ViewModels.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\obj\Debug\net8.0\refint\BNSWork.ViewModels.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\obj\Debug\net8.0\BNSWork.ViewModels.pdb
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.ViewModels\obj\Debug\net8.0\ref\BNSWork.ViewModels.dll

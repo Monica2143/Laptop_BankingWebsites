@@ -1,0 +1,12 @@
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\bin\Debug\net8.0\BNSWork.Models.deps.json
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\bin\Debug\net8.0\BNSWork.Models.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\bin\Debug\net8.0\BNSWork.Models.pdb
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\obj\Debug\net8.0\BNSWork.Models.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\obj\Debug\net8.0\BNSWork.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\obj\Debug\net8.0\BNSWork.Models.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\obj\Debug\net8.0\BNSWork.Models.AssemblyInfo.cs
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\obj\Debug\net8.0\BNSWork.Models.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\obj\Debug\net8.0\BNSWork.Models.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\obj\Debug\net8.0\refint\BNSWork.Models.dll
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\obj\Debug\net8.0\BNSWork.Models.pdb
+C:\Users\Lenovo\Downloads\Enterprise computing 2\BNSWork.Models\obj\Debug\net8.0\ref\BNSWork.Models.dll

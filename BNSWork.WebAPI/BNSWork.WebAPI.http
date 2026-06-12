@@ -1,0 +1,9 @@
+@BNSWork.WebAPI_HostAddress = https://localhost:7053
+
+
+//http://localhost:5277
+
+GET {{BNSWork.WebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
